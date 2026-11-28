@@ -1,0 +1,14 @@
+experiment,large_number,selection_method,conflict_transform,cost_transform,population_size,generations,chromosome_length,problems,solved_count,solved_pct,optimal_count,optimal_pct,mean_cost_ratio
+Tournament + M=10000,10000.0,tournament,linear,log,60,140,30,20,20,100.0,0,0.0,1.0936
+Tournament + M=1000,1000.0,tournament,linear,log,60,140,30,20,20,100.0,0,0.0,1.0936
+Tournament + M=500,500.0,tournament,linear,log,60,140,30,20,20,100.0,0,0.0,1.0936
+Roulette + M=10000,10000.0,roulette,linear,log,60,140,30,20,20,100.0,1,5.0,1.1041
+Roulette + M=1000,1000.0,roulette,linear,log,60,140,30,20,20,100.0,3,15.0,1.1293
+Boltzmann + M=1000,1000.0,boltzmann,linear,log,60,140,30,20,20,100.0,1,5.0,1.1183
+"f=sqrt, g=sqrt",10000.0,tournament,sqrt,sqrt,60,140,30,20,20,100.0,0,0.0,1.1009
+"f=log, g=log",10000.0,tournament,log,log,60,140,30,20,20,100.0,0,0.0,1.0936
+"f=linear, g=linear",10000.0,tournament,linear,linear,60,140,30,20,20,100.0,0,0.0,1.1018
+"Pop=40, N=30",10000.0,tournament,linear,log,40,140,30,20,20,100.0,1,5.0,1.1207
+"Pop=100, N=30",10000.0,tournament,linear,log,100,140,30,20,20,100.0,2,10.0,1.0923
+"Pop=60, N=40",10000.0,tournament,linear,log,60,140,40,20,20,100.0,2,10.0,1.1149
+"Pop=60, N=50",10000.0,tournament,linear,log,60,140,50,20,20,100.0,1,5.0,1.0941

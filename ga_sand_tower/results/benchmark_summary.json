@@ -1,0 +1,18 @@
+{
+  "total_problems": 100,
+  "ga_goal_success_count": 100,
+  "ga_goal_success_pct": 100.0,
+  "ga_optimal_count": 13,
+  "ga_optimal_pct_of_successes": 13.0,
+  "ga_optimal_pct_of_total": 13.0,
+  "mean_ratio_all_100": 1.0753877517171804,
+  "std_ratio_all_100": 0.0565214711781498,
+  "mean_ratio_successful_only": 1.0753877517171804,
+  "std_ratio_successful_only": 0.0565214711781498,
+  "mean_optimum_cost": 51.71,
+  "mean_ga_cost_successful": 55.73,
+  "mean_astar_runtime_sec": 8.757998593000229,
+  "mean_ga_runtime_sec": 12.883764840004734,
+  "ucs_verification_matches": 20,
+  "ucs_verification_count": 20
+}
