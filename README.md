@@ -1,3 +1,5 @@
+<div dir="rtl">
+
 # حل مسئله برج شن ($5 \times 2$) با الگوریتم ژنتیک مبتنی بر دنباله اکشن‌ها (`ga_sand_tower`)
 
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-blue.svg)](#نصب-و-اجرای-سریع)
@@ -51,6 +53,8 @@
 
 ## نصب و اجرای سریع
 
+<div dir="ltr">
+
 ```bash
 # ۱. نصب پیش‌نیازها
 pip install -r ga_sand_tower/requirements.txt
@@ -65,9 +69,13 @@ python ga_sand_tower/run_demo.py
 python ga_sand_tower/run_benchmark.py
 ```
 
+</div>
+
 ---
 
 ## مستندات تکمیلی
 - **گزارش علمی کامل، اثبات قبول‌پذیری هیوریستیک و توجیه گام‌های ۱ تا ۷:** [`ga_sand_tower/DOCUMENTATION.md`](ga_sand_tower/DOCUMENTATION.md)
 - **توضیح ساختار پکیج:** [`ga_sand_tower/README.md`](ga_sand_tower/README.md)
 - **مستند کامل تعاملات فنی و روند طراحی:** [`ga_sand_tower/AI_PROMPTS_TRANSCRIPT.md`](ga_sand_tower/AI_PROMPTS_TRANSCRIPT.md)
+
+</div>

@@ -1,3 +1,5 @@
+<div dir="rtl">
+
 # پکیج `ga_sand_tower` — الگوریتم ژنتیک مبتنی بر دنباله اکشن‌ها (برج شن ۵×۲)
 
 این پکیج شامل پیاده‌سازی کامل **محیط شبیه‌سازی برج شن**، **فرمول‌بندی دنباله اکشن‌ها (گام‌های ۱ تا ۷)**، **الگوریتم ژنتیک (`GA`)**، **الگوریتم‌های بهینه جستجوی فضای حالت (`A*` و `UCS`)**، **بنچمارک ۱۰۰ مسئله تصادفی**، **آزمایش حساسیت هایپرپارامترها** و **تست‌های واحد** است.
@@ -31,12 +33,16 @@
 
 ## نحوه نصب، تست و اجرا
 
+<div dir="ltr">
+
 ```bash
 pip install -r ga_sand_tower/requirements.txt
 python -m pytest ga_sand_tower/tests/test_ga_sand_tower.py -v
 python ga_sand_tower/run_demo.py
 python ga_sand_tower/run_benchmark.py
 ```
+
+</div>
 
 ### گزینه‌های اسکریپت بنچمارک (`run_benchmark.py`)
 - `--pop 80`: اندازه جمعیت (عدد زوج)
@@ -46,3 +52,5 @@ python ga_sand_tower/run_benchmark.py
 - `--skip-hyperparams`: اجرای بنچمارک ۱۰۰ مسئله بدون تست حساسیت هایپرپارامترها
 
 برای مطالعه تحلیل ریاضی، اثبات قبول‌پذیری هیوریستیک و جزئیات کامل آزمایش‌ها، [`DOCUMENTATION.md`](DOCUMENTATION.md) را مشاهده کنید.
+
+</div>

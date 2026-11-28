@@ -1,9 +1,15 @@
+<div dir="rtl">
+
 # مستندسازی رسمی مسئله (Action-Sequence Problem Formulation)
 
 ## ۱. ایده اصلی: تغییر بازنمایی از «حالت سندباکس» به «دنباله اکشن‌ها»
 در رویکرد جدید (مناسب برای Local Search و Genetic Algorithm)، هر کاندیدای راه‌حل یک **دنباله با طول ثابت $N$ از اکشن‌ها** است که از حالت اولیه `initial_state` اجرا می‌شود:
 
+<div dir="ltr">
+
 $$x = (a_1, a_2, \dots, a_N), \quad a_i \in \mathcal{A}$$
+
+</div>
 
 در اصطلاح الگوریتم ژنتیک:
 - کل دنباله $x$ یک **کروموزوم (Chromosome)** است.
@@ -31,6 +37,9 @@ $$x = (a_1, a_2, \dots, a_N), \quad a_i \in \mathcal{A}$$
 
 ### مثال شاخص ۵ طبقه (`prof_example_5x2`)
 نسخه ۵×۲ تعمیم‌یافته از مثال استاد که تمام سناریوهای تمرکز روی برج ۵ طبقه را پوشش می‌دهد:
+
+<div dir="ltr">
+
 ```text
 1 0
 0 1
@@ -38,6 +47,8 @@ $$x = (a_1, a_2, \dots, a_N), \quad a_i \in \mathcal{A}$$
 1 0
 0 1
 ```
+
+</div>
 
 ---
 
@@ -66,11 +77,24 @@ $$x = (a_1, a_2, \dots, a_N), \quad a_i \in \mathcal{A}$$
 - **ورودی:** `sequence` (کروموزوم با طول $N$)
 - **خروجی:** `float`
 - **تعریف:** مجموع هزینه اکشن‌های مؤثر تا زمان رسیدن به هدف (یا پایان دنباله) به علاوه جریمه قابل تنظیم برای اکشن‌های نامعتبرِ قبل از هدف:
+
+<div dir="ltr">
+
 $$\text{path\_cost}(x) = \sum_{t \in \text{effective}} c(a_t) + \lambda_{\text{invalid}} \cdot \text{invalid\_count}(x)$$
+
+</div>
 
 ### ج) تابع ارزش / شایستگی (`value` / `fitness`)
 - **ورودی:** `sequence` (کروموزوم با طول $N$)
 - **خروجی:** `float` (مقدار بزرگ‌تر = راه‌حل بهتر)
 - **تعریف:**
+
+<div dir="ltr">
+
 $$\text{value}(x) = \begin{cases} M - \text{path\_cost}(x) & \text{if } \text{goal\_test}(x) = \text{True} \\ \text{progress\_score}(x) & \text{if } \text{goal\_test}(x) = \text{False} \end{cases}$$
+
+</div>
+
 که در آن $M = \text{LARGE\_NUMBER} = 10{,}000.0$ و `progress_score(x)` عددی در بازه $[0, 1000)$ است.
+
+</div>
